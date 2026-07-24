@@ -45,6 +45,15 @@ main.flex {
     color: var(--red-button);
   }
 
+  & .product-category {
+    color: var(--blue-button);
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-top: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
   & .product-details {
     margin-inline: 1.1rem;
   }

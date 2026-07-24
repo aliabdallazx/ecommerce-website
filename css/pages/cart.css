@@ -27,45 +27,103 @@ header.flex {
   }
 }
 
-section.cart article.flex {
-  background-color: var(--white);
-  border-top: 2px solid var(--blue-button);
+section.cart-items {
   margin-top: 1.8rem;
-
-  justify-content: space-between;
-  max-width: 450px;
+  display: grid;
+  gap: 1rem;
+  max-width: 850px;
   margin-inline: auto;
+}
+
+section.cart-items .empty-cart {
+  padding: 1.6rem;
+  background-color: var(--white);
+  border-radius: 0.6rem;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px 0px;
+  text-align: center;
+  color: var(--bodyFont);
+}
+
+.cart-item {
+  background-color: var(--white);
+  border-radius: 0.8rem;
+  padding: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px 0px;
+  gap: 1rem;
+}
+
+.cart-item img {
+  width: 90px;
+  height: 90px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.cart-item-info {
+  flex: 1;
+  text-align: left;
+}
+
+.cart-item-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.cart-item-category {
+  font-size: 0.75rem;
+  color: var(--blue-button);
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.cart-item-price,
+.cart-item-total {
+  font-size: 0.9rem;
+  color: var(--bodyFont);
+}
+
+.cart-item-controls {
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.cart-item-controls button,
+button.remove-item,
+button.clear,
+button.checkout {
+  border: none;
+  background: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cart-item-controls button {
+  color: var(--blue-button);
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--blue-button);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button.remove-item {
+  color: var(--red-button);
+}
+
+button.clear {
+  background-color: var(--red-button);
+  color: var(--white);
+
+  margin-top: 1rem;
   border-radius: 4px;
-  font-weight: 500;
-
-  box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 1px -1px,
-    rgba(0, 0, 0, 0.14) 0px 1px 1px 0px, rgba(0, 0, 0, 0.12) 0px 1px 3px 0px;
-
-  & .fa-trash-can {
-    color: var(--red-button);
-    margin-left: 1rem;
-  }
-
-  & button.decrease {
-    color: var(--blue-button);
-    font-size: 1.9rem;
-  }
-
-  & .quantity {
-    background-color: var(--blue-button);
-    color: var(--white);
-    font-size: 0.8rem;
-    height: 21px;
-    width: 21px;
-    border-radius: 50%;
-    justify-content: center;
-    margin-inline: 0.4rem;
-  }
-
-  & button.increase {
-    color: var(--blue-button);
-    font-size: 1.4rem;
-  }
+  padding: 6px 8px;
+  font-size: 0.8rem;
 }
 
 button.clear {

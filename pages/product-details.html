@@ -33,17 +33,23 @@
 
   >
     <header class="flex ">
-      <a href="/" class="logo">
+      <a href="../index.html" class="logo">
         <i class="fa-solid fa-bag-shopping"></i>
         <span style="font-weight: bold">AWU</span>
         <p style="letter-spacing: 0.5px">Shopping</p>
       </a>
 
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#products">Products</a>
+        <a href="./cart.html">Cart</a>
+      </nav>
+
       <div class="links">
         <a style="position: relative" class="cart" href="./cart.html">
           <i class="fa-solid fa-cart-shopping"></i>
           $0.00
-          <span class="products-number">2</span>
+          <span class="products-number">0</span>
         </a>
         <a class="sign-in" href="./signin.html">
           <i class="fa-solid fa-right-to-bracket"></i>
@@ -57,20 +63,21 @@
     </header>
 
     <main style="text-align: center;" class="flex">
-    
-      <img alt="" src="../images/3.webp" />
+      <img class="product-image" alt="" src="../images/3.webp" />
 
       <div class="product-details">
         <div style="justify-content: space-between" class="flex">
-          <h2>Product title</h2>
+          <div>
+            <h2>Product title</h2>
+            <p class="product-category"></p>
+          </div>
           <p class="price">$14.99</p>
         </div>
 
         <p class="description">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-          eveniet eos rem molestiae repellendus, ducimus distinctio perspiciatis
-          veniam, neque iure illo eligendi. Lorem ipsum dolor sit amet,
-          consectetur adipisicing elit Suscipit consectetur.
+          Discover premium craftsmanship with thoughtful details for everyday
+          wear. This piece delivers modern comfort, polished styling, and durable
+          materials designed to perform across work and weekend plans.
         </p>
 
         <button class="flex add-to-cart">
@@ -78,13 +85,13 @@
           Add To Cart
         </button>
       </div>
-
     </main>
 
     <footer class="">
       Designed and developed by
-      <span> Ali Hassan </span>
-      © 2024.
+      <span> ALZAIM ALI </span>
+      © 2026.
     </footer>
+    <script src="../js/main.js"></script>
   </body>
 </html>

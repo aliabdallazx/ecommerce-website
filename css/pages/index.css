@@ -114,6 +114,16 @@ main section.products.flex{
     text-transform: capitalize;
   }
 
+  & .card .content .category {
+    padding-inline: 0.4rem;
+    margin: 0.2rem 0 0.4rem;
+    font-size: 0.75rem;
+    color: var(--blue-button);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
   & .card .content .description {
     padding-inline: 0.4rem;
     font-size: 0.8rem;

@@ -30,11 +30,17 @@
           <p style="letter-spacing: 0.5px">Shopping</p>
         </div>
 
+        <nav class="nav-links">
+          <a href="./index.html">Home</a>
+          <a href="#products">Products</a>
+          <a href="./pages/cart.html">Cart</a>
+        </nav>
+
         <div class="links">
           <a style="position: relative" class="cart" href="./pages/cart.html">
             <i class="fa-solid fa-cart-shopping"></i>
             $0.00
-            <span class="products-number">2</span>
+            <span class="products-number">0</span>
           </a>
           <a class="sign-in" href="./pages/signin.html">
             <i class="fa-solid fa-right-to-bracket"></i>
@@ -62,26 +68,22 @@
         Recommended for you
       </h1>
 
-      <section class="products flex">
+      <section id="products" class="products flex">
         <article class="card">
-          <a href="/pages/product-details.html">
-            <img width="266" src="./images/1.png" alt="" srcset="" />
+          <a href="./pages/product-details.html?id=1">
+            <img width="266" src="./images/1.png" alt="Modern Leather Sneaker" srcset="" />
           </a>
 
           <div style="width: 266px" class="content">
-            <h1 class="title">Product Title</h1>
+            <h1 class="title">Modern Leather Sneaker</h1>
+            <p class="category">Footwear</p>
             <p class="description">
-              Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-              tempore dolor in, accusantium laudantium accusamus.
+              Smooth leather with a lightweight sole, ideal for casual and office wear.
             </p>
 
-            <div
-              class="flex"
-              style="justify-content: space-between; padding-bottom: 0.7rem"
-            >
-              <div class="price">$100</div>
-
-              <button class="add-to-cart flex">
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$125</div>
+              <button class="add-to-cart flex" data-product-id="1">
                 <i class="fa-solid fa-cart-plus"></i>
                 Add To Cart
               </button>
@@ -90,24 +92,20 @@
         </article>
 
         <article class="card">
-          <a href="/pages/product-details.html">
-            <img width="266" src="./images/2.webp" alt="" srcset="" />
+          <a href="./pages/product-details.html?id=4">
+            <img width="266" src="./images/4.webp" alt="Modern Work Jacket" srcset="" />
           </a>
 
           <div style="width: 266px" class="content">
-            <h1 class="title">Product Title</h1>
+            <h1 class="title">Modern Work Jacket</h1>
+            <p class="category">Outerwear</p>
             <p class="description">
-              Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-              tempore dolor in, accusantium laudantium accusamus.
+              A tailored jacket with a comfortable fit and premium finish.
             </p>
 
-            <div
-              class="flex"
-              style="justify-content: space-between; padding-bottom: 0.7rem"
-            >
-              <div class="price">$100</div>
-
-              <button class="add-to-cart flex">
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$175</div>
+              <button class="add-to-cart flex" data-product-id="4">
                 <i class="fa-solid fa-cart-plus"></i>
                 Add To Cart
               </button>
@@ -116,24 +114,20 @@
         </article>
 
         <article class="card">
-          <a href="/pages/product-details.html">
-            <img width="266" src="./images/3.webp" alt="" srcset="" />
+          <a href="./pages/product-details.html?id=2">
+            <img width="266" src="./images/2.webp" alt="Executive Travel Bag" srcset="" />
           </a>
 
           <div style="width: 266px" class="content">
-            <h1 class="title">Product Title</h1>
+            <h1 class="title">Executive Travel Bag</h1>
+            <p class="category">Bags</p>
             <p class="description">
-              Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-              tempore dolor in, accusantium laudantium accusamus.
+              Spacious and durable carry bag with a polished finish for business travel.
             </p>
 
-            <div
-              class="flex"
-              style="justify-content: space-between; padding-bottom: 0.7rem"
-            >
-              <div class="price">$100</div>
-
-              <button class="add-to-cart flex">
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$145</div>
+              <button class="add-to-cart flex" data-product-id="2">
                 <i class="fa-solid fa-cart-plus"></i>
                 Add To Cart
               </button>
@@ -142,24 +136,20 @@
         </article>
 
         <article class="card">
-          <a href="/pages/product-details.html">
-            <img width="266" src="./images/4.webp" alt="" srcset="" />
+          <a href="./pages/product-details.html?id=8">
+            <img width="266" src="./images/8.png" alt="Everyday Carry Backpack" srcset="" />
           </a>
 
           <div style="width: 266px" class="content">
-            <h1 class="title">Product Title</h1>
+            <h1 class="title">Everyday Carry Backpack</h1>
+            <p class="category">Bags</p>
             <p class="description">
-              Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-              tempore dolor in, accusantium laudantium accusamus.
+              Organized compartments with a clean exterior for daily use.
             </p>
 
-            <div
-              class="flex"
-              style="justify-content: space-between; padding-bottom: 0.7rem"
-            >
-              <div class="price">$100</div>
-
-              <button class="add-to-cart flex">
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$149</div>
+              <button class="add-to-cart flex" data-product-id="8">
                 <i class="fa-solid fa-cart-plus"></i>
                 Add To Cart
               </button>
@@ -168,24 +158,20 @@
         </article>
 
         <article class="card">
-          <a href="/pages/product-details.html">
-            <img width="266" src="./images/5.webp" alt="" srcset="" />
+          <a href="./pages/product-details.html?id=3">
+            <img width="266" src="./images/3.webp" alt="Essential Stretch Shirt" srcset="" />
           </a>
 
           <div style="width: 266px" class="content">
-            <h1 class="title">Product Title</h1>
+            <h1 class="title">Essential Stretch Shirt</h1>
+            <p class="category">Apparel</p>
             <p class="description">
-              Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-              tempore dolor in, accusantium laudantium accusamus.
+              Lightweight fabric designed to keep you comfortable and polished all day.
             </p>
 
-            <div
-              class="flex"
-              style="justify-content: space-between; padding-bottom: 0.7rem"
-            >
-              <div class="price">$100</div>
-
-              <button class="add-to-cart flex">
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$89</div>
+              <button class="add-to-cart flex" data-product-id="3">
                 <i class="fa-solid fa-cart-plus"></i>
                 Add To Cart
               </button>
@@ -194,24 +180,20 @@
         </article>
 
         <article class="card">
-          <a href="/pages/product-details.html">
-            <img width="266" src="./images/6.webp" alt="" srcset="" />
+          <a href="./pages/product-details.html?id=6">
+            <img width="266" src="./images/6.webp" alt="Premium Knit Tee" srcset="" />
           </a>
 
           <div style="width: 266px" class="content">
-            <h1 class="title">Product Title</h1>
+            <h1 class="title">Premium Knit Tee</h1>
+            <p class="category">Apparel</p>
             <p class="description">
-              Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-              tempore dolor in, accusantium laudantium accusamus.
+              Soft stretch fabric with a clean look for layered styling.
             </p>
 
-            <div
-              class="flex"
-              style="justify-content: space-between; padding-bottom: 0.7rem"
-            >
-              <div class="price">$100</div>
-
-              <button class="add-to-cart flex">
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$55</div>
+              <button class="add-to-cart flex" data-product-id="6">
                 <i class="fa-solid fa-cart-plus"></i>
                 Add To Cart
               </button>
@@ -220,24 +202,20 @@
         </article>
 
         <article class="card">
-          <a href="/pages/product-details.html">
-            <img width="266" src="./images/7.webp" alt="" srcset="" />
+          <a href="./pages/product-details.html?id=5">
+            <img width="266" src="./images/5.webp" alt="Signature Eyewear" srcset="" />
           </a>
 
           <div style="width: 266px" class="content">
-            <h1 class="title">Product Title</h1>
+            <h1 class="title">Signature Eyewear</h1>
+            <p class="category">Accessories</p>
             <p class="description">
-              Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-              tempore dolor in, accusantium laudantium accusamus.
+              Minimal frames with a polished finish for everyday sophistication.
             </p>
 
-            <div
-              class="flex"
-              style="justify-content: space-between; padding-bottom: 0.7rem"
-            >
-              <div class="price">$100</div>
-
-              <button class="add-to-cart flex">
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$99</div>
+              <button class="add-to-cart flex" data-product-id="5">
                 <i class="fa-solid fa-cart-plus"></i>
                 Add To Cart
               </button>
@@ -246,24 +224,64 @@
         </article>
 
         <article class="card">
-          <a href="/pages/product-details.html">
-            <img width="266" src="./images/8.png" alt="" srcset="" />
+          <a href="./pages/product-details.html?id=9">
+            <img width="266" src="./images/1.png" alt="Wool Blend Overcoat" srcset="" />
           </a>
 
           <div style="width: 266px" class="content">
-            <h1 class="title">Product Title</h1>
+            <h1 class="title">Wool Blend Overcoat</h1>
+            <p class="category">Outerwear</p>
             <p class="description">
-              Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-              tempore dolor in, accusantium laudantium accusamus.
+              Warm, elegant, and ideal for formal or weekend wear.
             </p>
 
-            <div
-              class="flex"
-              style="justify-content: space-between; padding-bottom: 0.7rem"
-            >
-              <div class="price">$100</div>
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$199</div>
+              <button class="add-to-cart flex" data-product-id="9">
+                <i class="fa-solid fa-cart-plus"></i>
+                Add To Cart
+              </button>
+            </div>
+          </div>
+        </article>
 
-              <button class="add-to-cart flex">
+        <article class="card">
+          <a href="./pages/product-details.html?id=10">
+            <img width="266" src="./images/4.webp" alt="Formal Dress Shoes" srcset="" />
+          </a>
+
+          <div style="width: 266px" class="content">
+            <h1 class="title">Formal Dress Shoes</h1>
+            <p class="category">Footwear</p>
+            <p class="description">
+              Polished leather shoes with a timeless silhouette for meetings.
+            </p>
+
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$159</div>
+              <button class="add-to-cart flex" data-product-id="10">
+                <i class="fa-solid fa-cart-plus"></i>
+                Add To Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a href="./pages/product-details.html?id=8">
+            <img width="266" src="./images/8.png" alt="Leather Laptop Sleeve" srcset="" />
+          </a>
+
+          <div style="width: 266px" class="content">
+            <h1 class="title">Leather Laptop Sleeve</h1>
+            <p class="category">Accessories</p>
+            <p class="description">
+              Protective sleeve with premium leather finish for business tech.
+            </p>
+
+            <div class="flex" style="justify-content: space-between; padding-bottom: 0.7rem">
+              <div class="price">$59</div>
+              <button class="add-to-cart flex" data-product-id="8">
                 <i class="fa-solid fa-cart-plus"></i>
                 Add To Cart
               </button>
@@ -275,8 +293,8 @@
 
     <footer>
       Designed and developed by
-      <span> Ali Hassan </span>
-      © 2024.
+      <span> ALZAIM ALI </span>
+      © 2026.
     </footer>
 
 <script src="./js/main.js"></script>

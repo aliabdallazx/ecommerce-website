@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Profile</title>
+    <link rel="shortcut icon" href="../images/bag-shopping-solid.svg" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/pages/auth.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <header class="flex">
+      <a href="../index.html" class="logo">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span style="font-weight: bold">AWU</span>
+        <p style="letter-spacing: 0.5px">Shopping</p>
+      </a>
+      <div class="links">
+        <a style="position: relative" class="cart" href="./cart.html">
+          <i class="fa-solid fa-cart-shopping"></i>
+          $0.00
+          <span class="products-number">0</span>
+        </a>
+        <a class="sign-in" href="./signin.html">
+          <i class="fa-solid fa-right-to-bracket"></i>
+          Sign in
+        </a>
+        <a class="register" href="./register.html">
+          <i class="fa-solid fa-user-plus"></i>
+          Register
+        </a>
+      </div>
+    </header>
+    <main class="profile-container">
+      <div class="auth-card">
+        <div>
+          <img class="profile-photo" src="../images/1.png" alt="Profile photo" />
+          <h1 id="profile-welcome">Welcome back</h1>
+          <p class="subtext">Edit your details and upload a profile image to personalize your account.</p>
+        </div>
+
+        <div id="profile-message" class="message-box" style="display:none;"></div>
+
+        <form class="profile-form">
+          <div class="form-group">
+            <label for="profile-fullname">Full name</label>
+            <input id="profile-fullname" type="text" />
+          </div>
+
+          <div class="form-group">
+            <label for="profile-email">Email address</label>
+            <input id="profile-email" type="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="profile-bio">Profile bio</label>
+            <textarea id="profile-bio" placeholder="Write a short bio about yourself."></textarea>
+          </div>
+
+          <label class="preview-label">
+            <i class="fa-solid fa-image"></i>
+            Upload profile image
+            <input id="profile-image-input" type="file" accept="image/*" />
+          </label>
+
+          <button id="profile-update" class="primary">Update Profile</button>
+          <button id="logout-button" class="logout-button">Log Out</button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="">
+      Designed and developed by
+      <span> ALZAIM ALI </span>
+      © 2026.
+    </footer>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
